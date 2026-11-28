@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- GitHub Pages SPA fallback: restore the path that 404.html encoded into ?/ -->
+    <script>
+      (function (l) {
+        if (l.search[1] === "/") {
+          var decoded = l.search
+            .slice(1)
+            .split("&")
+            .map(function (s) { return s.replace(/~and~/g, "&"); })
+            .join("?");
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
+    </script>
+    <!-- Theme before first paint: dark by default, light only if chosen -->
+    <script>
+      try {
+        if (localStorage.getItem("lr-theme") === "light") document.documentElement.classList.remove("dark");
+      } catch (e) {}
+    </script>
+
+    <title>Centro Revisioni Colecchia · Leonardo Rodovero</title>
+    <meta name="description" content="Online booking and a back office for a car-inspection centre and garage in Turin." />
+    <meta name="author" content="Leonardo Rodovero" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#1a1816" />
+    <link rel="canonical" href="https://leoitaly.github.io/my-website/work/colecchia/" />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/my-website/assets/favicon_io/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/my-website/assets/favicon_io/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/my-website/assets/favicon_io/favicon-16x16.png" />
+    <link rel="manifest" href="/my-website/assets/favicon_io/site.webmanifest" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,400..700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://leoitaly.github.io/my-website/work/colecchia/" />
+    <meta property="og:title" content="Centro Revisioni Colecchia · Leonardo Rodovero" />
+    <meta property="og:description" content="Online booking and a back office for a car-inspection centre and garage in Turin." />
+    <meta property="og:image" content="https://leoitaly.github.io/my-website/assets/og/colecchia.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="Leonardo Rodovero" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Centro Revisioni Colecchia · Leonardo Rodovero" />
+    <meta name="twitter:description" content="Online booking and a back office for a car-inspection centre and garage in Turin." />
+    <meta name="twitter:image" content="https://leoitaly.github.io/my-website/assets/og/colecchia.jpg" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Leonardo Rodovero",
+      "jobTitle": "AI Engineer",
+      "description": "AI engineer building custom AI agents, automations and full-stack AI products with the teams that use them.",
+      "url": "https://leoitaly.github.io/my-website/",
+      "email": "mailto:leonardo.rodo@outlook.it",
+      "address": { "@type": "PostalAddress", "addressCountry": "DK" },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "DTU - Technical University of Denmark" },
+        { "@type": "CollegeOrUniversity", "name": "Politecnico di Torino" }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/leonardo-rodovero/",
+        "https://github.com/LeoItaly"
+      ],
+      "knowsAbout": ["AI agents", "LLM applications", "Model Context Protocol", "Workflow automation", "Full-stack development", "Evals"]
+    }
+    </script>
+    <script type="module" crossorigin src="/my-website/assets/index-BZvYhr_Z.js"></script>
+    <link rel="stylesheet" crossorigin href="/my-website/assets/index-CirqXs4T.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
