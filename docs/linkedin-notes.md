@@ -5,6 +5,20 @@ against the live profile on 2026-11-28, so the two stay consistent. Copy and pas
 
 Portfolio link to use everywhere: https://leoitaly.github.io/my-website/
 
+## Applied on 2026-11-28 (nothing shared to the feed)
+
+- Featured: portfolio link with the new share card.
+- MagVenture "AI Integration Specialist": "What's built so far" bullets added (title unchanged).
+- Student Assistant: ended Jul 2026.
+- Projects added with case-study links: CandidCheck, Vida Piena, PROOF, Axelbar & Axelhus,
+  Daily quiz bot, Reel-to-text bot. Colecchia got its case-study link. "Netto" dropped from the
+  Panino Maker title (thumbnail and description left as they were).
+- Certifications added: DataCamp Associate AI Engineer for Developers, LangChain Deep Agents.
+- Kept as is by choice: headline, About section, the existing positions.
+- Not added: CandidCheck and freelance as Experience positions.
+
+Case-study URLs end with a slash (`/work/<slug>/`) so LinkedIn previews them without a redirect.
+
 ---
 
 ## What's on LinkedIn today vs. the website
