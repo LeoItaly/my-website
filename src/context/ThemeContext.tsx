@@ -28,7 +28,7 @@ export const ThemeProvider: React.FC<ThemeProviderProps> = ({ children }) => {
     if (typeof window === "undefined") return "dark";
 
     try {
-      const saved = localStorage.getItem("theme") as Theme;
+      const saved = localStorage.getItem("lr-theme") as Theme;
       // Dark is the designed default; light is an opt-in variant.
       return saved === "light" ? "light" : "dark";
     } catch (error) {
@@ -48,7 +48,7 @@ export const ThemeProvider: React.FC<ThemeProviderProps> = ({ children }) => {
     }
 
     try {
-      localStorage.setItem("theme", theme);
+      localStorage.setItem("lr-theme", theme);
     } catch (error) {
       console.error("Error saving theme to localStorage:", error);
     }
