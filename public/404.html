@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Leonardo Rodovero · AI Engineer</title>
+    <!--
+      GitHub Pages SPA fallback (spa-github-pages pattern).
+      Turns /my-website/work/candidcheck into /my-website/?/work/candidcheck,
+      which index.html decodes back into the real path for React Router.
+      pathSegmentsToKeep = 1 keeps the "/my-website" project prefix.
+    -->
+    <script>
+      var pathSegmentsToKeep = 1;
+      var l = window.location;
+      l.replace(
+        l.protocol + "//" + l.hostname + (l.port ? ":" + l.port : "") +
+          l.pathname.split("/").slice(0, 1 + pathSegmentsToKeep).join("/") + "/?/" +
+          l.pathname.slice(1).split("/").slice(pathSegmentsToKeep).join("/").replace(/&/g, "~and~") +
+          (l.search ? "&" + l.search.slice(1).replace(/&/g, "~and~") : "") +
+          l.hash
+      );
+    </script>
+  </head>
+  <body></body>
+</html>

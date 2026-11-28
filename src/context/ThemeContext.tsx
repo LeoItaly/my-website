@@ -29,12 +29,8 @@ export const ThemeProvider: React.FC<ThemeProviderProps> = ({ children }) => {
 
     try {
       const saved = localStorage.getItem("theme") as Theme;
-      if (saved) return saved;
-
-      // Check system preference
-      return window.matchMedia("(prefers-color-scheme: dark)").matches
-        ? "dark"
-        : "light";
+      // Dark is the designed default; light is an opt-in variant.
+      return saved === "light" ? "light" : "dark";
     } catch (error) {
       console.error("Error reading theme from localStorage:", error);
       return "dark";

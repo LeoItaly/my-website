@@ -1,95 +1,45 @@
 /** @type {import('tailwindcss').Config} */
+const token = (name) => `oklch(var(--${name}) / <alpha-value>)`;
+
 export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   darkMode: 'class',
   theme: {
     extend: {
       colors: {
-        background: {
-          light: '#ffffff',
-          dark: '#0a0a0f',
-        },
-        primary: {
-          50: '#eef2ff',
-          100: '#e0e7ff',
-          200: '#c7d2fe',
-          300: '#a5b4fc',
-          400: '#818cf8',
-          500: '#6366f1',
-          600: '#4f46e5',
-          700: '#4338ca',
-          800: '#3730a3',
-          900: '#312e81',
-          950: '#1e1b4b',
-        },
-        secondary: {
-          50: '#faf5ff',
-          100: '#f3e8ff',
-          200: '#e9d5ff',
-          300: '#d8b4fe',
-          400: '#c084fc',
-          500: '#a855f7',
-          600: '#9333ea',
-          700: '#7e22ce',
-          800: '#6b21a8',
-          900: '#581c87',
-          950: '#3b0764',
-        },
-        accent: {
-          50: '#f0fdfa',
-          100: '#ccfbf1',
-          200: '#99f6e4',
-          300: '#5eead4',
-          400: '#2dd4bf',
-          500: '#14b8a6',
-          600: '#0d9488',
-          700: '#0f766e',
-          800: '#115e59',
-          900: '#134e4a',
-          950: '#042f2e',
-        },
+        bg: token('bg'),
+        surface: token('surface'),
+        raised: token('raised'),
+        line: token('line'),
+        ink: token('ink'),
+        muted: token('muted'),
+        faint: token('faint'),
+        signal: token('signal'),
+        'on-signal': token('on-signal'),
       },
       fontFamily: {
-        sans: ['Inter', 'sans-serif'],
-        mono: ['JetBrains Mono', 'monospace'],
+        display: ['"Bricolage Grotesque"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        sans: ['"Albert Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
       },
-      animation: {
-        'meteor': 'meteor 5s linear infinite',
-        'bounce-slow': 'bounce 3s infinite',
-        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-        'float': 'float 3s ease-in-out infinite',
-        'gradient': 'gradient 8s linear infinite',
-        'typewriter': 'typewriter 2s steps(40) forwards',
-        'blink': 'blink 1s step-end infinite',
+      fontSize: {
+        'display-xl': ['clamp(2.6rem, 1.2rem + 5vw, 5.4rem)', { lineHeight: '0.98', letterSpacing: '-0.035em' }],
+        'display-l': ['clamp(2.1rem, 1.3rem + 3.2vw, 4.25rem)', { lineHeight: '1.02', letterSpacing: '-0.03em' }],
+        'display-m': ['clamp(1.6rem, 1.2rem + 1.5vw, 2.5rem)', { lineHeight: '1.1', letterSpacing: '-0.02em' }],
+        'display-s': ['clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem)', { lineHeight: '1.2', letterSpacing: '-0.01em' }],
+        lead: ['clamp(1.075rem, 1rem + 0.35vw, 1.3rem)', { lineHeight: '1.6' }],
       },
-      keyframes: {
-        meteor: {
-          '0%': { transform: 'rotate(215deg) translateX(0)', opacity: 1 },
-          '70%': { opacity: 1 },
-          '100%': {
-            transform: 'rotate(215deg) translateX(-500px)',
-            opacity: 0,
-          },
-        },
-        float: {
-          '0%, 100%': { transform: 'translateY(0)' },
-          '50%': { transform: 'translateY(-10px)' },
-        },
-        gradient: {
-          '0%': { backgroundPosition: '0% 50%' },
-          '50%': { backgroundPosition: '100% 50%' },
-          '100%': { backgroundPosition: '0% 50%' },
-        },
-        typewriter: {
-          to: { width: '100%' }
-        },
-        blink: {
-          '0%, 100%': { borderColor: 'transparent' },
-          '50%': { borderColor: 'white' }
-        }
+      maxWidth: {
+        page: '1240px',
+        prose: '68ch',
       },
-      backgroundImage: {
-        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+      spacing: {
+        gutter: 'clamp(1.25rem, 4vw, 3rem)',
+        section: 'clamp(5rem, 3rem + 7vw, 10rem)',
+      },
+      transitionTimingFunction: {
+        'out-quart': 'cubic-bezier(0.25, 1, 0.5, 1)',
+        'out-expo': 'cubic-bezier(0.16, 1, 0.3, 1)',
       },
     },
   },

@@ -1,19 +1,30 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Navigate, Route, Routes } from "react-router-dom";
+import { MotionConfig } from "framer-motion";
 import { ThemeProvider } from "./context/ThemeContext";
+import Layout from "./components/layout/Layout";
+import ScrollManager from "./components/layout/ScrollManager";
 import HomePage from "./pages/HomePage";
-import PapersPage from "./pages/PapersPage";
-// import AIToolsPage from "./pages/AIToolsPage"; // AI Tools page removed
+import CaseStudyPage from "./pages/CaseStudyPage";
+import UniversityPage from "./pages/UniversityPage";
+import NotFoundPage from "./pages/NotFoundPage";
 
 function App() {
   return (
     <ThemeProvider>
-      <Router basename="/my-website">
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/papers" element={<PapersPage />} />
-          {/* <Route path="/ai-tools" element={<AIToolsPage />} /> AI Tools page removed */}
-        </Routes>
-      </Router>
+      <MotionConfig reducedMotion="user">
+        <Router basename="/my-website">
+          <ScrollManager />
+          <Routes>
+            <Route element={<Layout />}>
+              <Route path="/" element={<HomePage />} />
+              <Route path="/work/:slug" element={<CaseStudyPage />} />
+              <Route path="/university" element={<UniversityPage />} />
+              <Route path="/papers" element={<Navigate to="/university#papers" replace />} />
+              <Route path="*" element={<NotFoundPage />} />
+            </Route>
+          </Routes>
+        </Router>
+      </MotionConfig>
     </ThemeProvider>
   );
 }
