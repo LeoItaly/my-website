@@ -17,7 +17,7 @@ export const profile = {
   },
   headline: "I build custom AI agents that take the repetitive work off your team.",
   intro:
-    "Applied AI engineer based in Copenhagen. I sit with the people doing the work, prototype in days, iterate on their feedback, and ship agents that connect the tools they already use.",
+    "Applied AI engineer based in Copenhagen. I start with the problem, not the request: I sit with the people doing the work, design the solution, prototype in days and ship agents that connect the tools they already use.",
 };
 
 export interface Role {

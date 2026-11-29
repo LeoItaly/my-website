@@ -45,6 +45,19 @@ Share images added on 2026-11-29 (1200x630 hero shots of each live site):
   Post Inspector, so the project media uses the same image uploaded as a custom thumbnail.
   LinkedIn's own preview should catch up when its cache expires (up to about a week).
 
+## Changed on 2026-11-29: About gains "problem first, design first"
+
+The live About is still Leo's own text, not the draft below. Two edits, matching the website's
+"How I work" section:
+
+- Paragraph 3 now says the job is understanding what people are actually trying to accomplish,
+  which isn't always what they first ask for, then designing the solution.
+- A new paragraph after it: coding agents made code cheap, design still isn't; on CandidCheck every
+  change is designed with the agent first, review is automated, agent mistakes become skill rules,
+  and "agents check the lines; I check the decisions" (2,700 commits, 50 releases in six months).
+
+Saved without sharing to the feed. The About is now about 1,670 characters.
+
 ---
 
 ## What's on LinkedIn today vs. the website
@@ -72,14 +85,14 @@ Keeps MagVenture out of the spotlight, as on the site:
 
 > I build custom AI agents that take the repetitive work off a team.
 >
-> I start next to the people doing the work, find where the hours go, prototype in days on their real data, and iterate on their feedback until the tool fits how they already work. Then I connect it to the apps they use every day, keep a person approving what goes out, train the team and hand the agent to a named owner.
+> Coding agents made writing code cheap. Understanding the problem and designing the right solution still aren't, and that's where most of my time goes. I start next to the people doing the work, and I don't just build what's asked: the first question is what they're trying to accomplish, because the better solution often isn't the one in the request. Then I design it (architecture, data, where a person signs off, what can go wrong), prototype on their real data within days and iterate on their feedback. Finally I connect it to the apps they use every day, train the team and hand the agent to a named owner.
 >
 > What that looks like in practice:
 > • In-house: each department gets an agent for its most repetitive work. Support gets draft replies from the inbox, grounded only in approved documents; Medical Affairs gets literature screening for regulatory reports, with a reason for every decision.
 > • CandidCheck: I built a technical hiring-test platform from zero as its lead AI engineer: AI test builder, sandboxed code execution in 18 languages, evals with an LLM-as-judge and a remote MCP server, all hosted in the EU.
 > • Vida Piena: for a tour guide in Rio, working remotely from Denmark, I set up the booking platforms, built the website and added a Claude WhatsApp assistant that answers real customers and books tours, plus a Telegram assistant that runs his calendar.
 >
-> I also build with agents. On CandidCheck, Claude Code works like a small engineering team with a process: project skills for every workflow, a fresh session that verifies each change, and parallel audits before every release. That's how I shipped about 2,700 commits and 50 production releases in six months.
+> I build with agents the same way. On CandidCheck, Claude Code works like a small engineering team, and I run it like one. Every change is designed with the agent before any code. Review is automated: a fresh session verifies each change and parallel audits run before every release. When an agent gets something wrong, the fix goes into its skills, so the mistake doesn't come back. The judgment calls stay with me: agents check the lines; I check the decisions. That's how I shipped about 2,700 commits and 50 production releases in six months.
 >
 > MSc in Human-Centered AI from DTU (2026), BSc in Computer & Media Engineering from Politecnico di Torino. Italian, based in Copenhagen.
 >

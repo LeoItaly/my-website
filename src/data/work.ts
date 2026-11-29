@@ -121,8 +121,10 @@ export const work: CaseStudy[] = [
     ],
     process: [
       "I built CandidCheck with AI agent orchestration in Claude Code, and treated the agents like a team that needs a process.",
-      "31 project skills encode the workflows: build, verify, pre-ship audit, error sweeps, test expansion and docs hygiene.",
+      "Each roadmap item is designed with the agent before it is built: the architecture, the data, and the decisions it must not make on its own.",
+      "31 project skills encode the workflows: build, verify, pre-ship audit, error sweeps, test expansion and docs hygiene. When an agent gets something wrong, the lesson goes into the skill, so the next session doesn't repeat it.",
       "Every roadmap item is built in one session and verified by a separate, fresh session on its own worktree before it merges.",
+      "Wording and product decisions come to me as one batch of questions. The rest of the agent's calls I review in its hand-over report.",
       "Before each release, five audit legs run in parallel, then a regression gate, the deploy and a release tag.",
       "Permanent tests guard the rules that must never break, such as tenant isolation and what data may reach a model. Nightly CI runs the full suite.",
     ],
