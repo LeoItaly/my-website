@@ -19,6 +19,32 @@ Portfolio link to use everywhere: https://leoitaly.github.io/my-website/
 
 Case-study URLs end with a slash (`/work/<slug>/`) so LinkedIn previews them without a redirect.
 
+## Changed on 2026-11-29: projects link to the project itself
+
+Wherever a project has its own live site, its LinkedIn media is now that site's link and preview
+instead of the portfolio case-study card:
+
+| Project | Media link | Preview LinkedIn shows |
+|---|---|---|
+| CandidCheck | https://candidcheck.com/ | Site share card ("See what candidates can really do…") |
+| Vida Piena | https://riovidapiena.com/ | Vidapiena graffiti logo |
+| PROOF | https://proofwear.vercel.app/ | "LESS NOISE" hero shot (share image added to the site on 2026-11-29) |
+| Axelbar & Axelhus | https://axel-helsingor.vercel.app/ | Photo of the bar at night |
+| Colecchia | https://officinacolecchia.com/ | Homepage hero (custom thumbnail uploaded; the portfolio card and the old logo item were removed) |
+
+Daily quiz bot and Reel-to-text bot have no site of their own, so they keep the portfolio `#lab` link.
+Featured still points to the portfolio.
+
+Share images added on 2026-11-29 (1200x630 hero shots of each live site):
+
+- PROOF: `public/og-image.jpg` plus absolute og:image/twitter tags, commit 8f12780 in LeoItaly/PROOF,
+  deployed with `vercel --prod`. LinkedIn cache refreshed; the project media shows the new image.
+- Colecchia: `public/og-image.jpg` (index.html already pointed to it), commit 645a1cd, plus
+  abf5027 which versions the tag as `og-image.jpg?v=2`, in LeoItaly/colecchia-auto-web. Both
+  published from Lovable. LinkedIn had cached the earlier 404 and still showed a Klarna logo in
+  Post Inspector, so the project media uses the same image uploaded as a custom thumbnail.
+  LinkedIn's own preview should catch up when its cache expires (up to about a week).
+
 ---
 
 ## What's on LinkedIn today vs. the website
@@ -99,7 +125,7 @@ Keep as they are: Student Assistant at MagVenture, athme (Software Developer Int
 
 Already on LinkedIn (keep): MSc thesis, Panino Maker, Colecchia, GoodClass.ai, MoodWise, NYC Noise Story, UX Engineering, Deep Learning in CV, DDPM, WebGL reflections.
 
-Add these, each linked to its case-study page:
+Add these (since 2026-11-29 the media link is the project's own site where it has one; see above):
 
 | Project | Dates | Link |
 |---|---|---|
